@@ -1,3 +1,3 @@
 Hardware Schematic:
 
-![](https://github.com/mooneyj/pedalpower-interface/blob/master/national-grid-schematic.svg)
+![](https://github.com/mooneyj/pedalpower-interface/blob/master/national-grid-schematic.png)
