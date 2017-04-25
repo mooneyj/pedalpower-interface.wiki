@@ -1,0 +1,3 @@
+This project is concerned with gathering data from our pedal powered electricity generators and transmitting this real time information wirelessly to a variety of devices. These will include a laptop which can then use the data for simulating a model house/town/country and a display board which will display calories burned.
+
+The primary objective is to provide the information in the most general way possible which can be interfaced with all of our other devices.
