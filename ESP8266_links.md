@@ -6,6 +6,7 @@ https://espressif.com/sites/default/files/documentation/esp8266-technical_refere
 
 # RESTful API
 https://arest.io/
+https://en.wikipedia.org/wiki/Representational_state_transfer
 
 # ADC
 [ADS1015 12-Bit ADC - 4 Channel](https://www.adafruit.com/product/1083)
