@@ -1,8 +1,11 @@
 https://espressif.com/sites/default/files/documentation/esp8266-technical_reference_en.pdf
 ![ESP8266_nodemcu-v1.0-pinout](http://www.kloppenborg.net/images/blog/esp8266/esp8266-node-mcu-pinout.png)
 
-#EasyESP
+# EasyESP
 [easyESP -firmware for esp, might be easy to configure this rather than flash custom code](https://www.letscontrolit.com/wiki/index.php/ESPEasy)
+
+# RESTful API
+https://arest.io/
 
 # ADC
 [ADS1015 12-Bit ADC - 4 Channel](https://www.adafruit.com/product/1083)
